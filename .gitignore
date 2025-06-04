@@ -36,4 +36,4 @@ out/
 
 .vscode/
 out/
-src/main/docker/*.jar
+src/main/docker/*.jar\nbin/*
